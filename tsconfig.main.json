@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "dist/main",
+    "module": "commonjs",
+    "target": "ES2020"
+  },
+  "include": ["src/shared/**/*.ts", "src/preload/**/*.ts", "src/main/**/*.ts"]
+}

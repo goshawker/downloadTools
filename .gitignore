@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+*.swp
+*.swo
+*.app
+
+# Build
+macOS/.build/
+macOS/*.app
+node_modules/
+dist/
+
+# IDE
+*.xcworkspace
+xcuserdata/

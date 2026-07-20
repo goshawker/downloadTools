@@ -1,0 +1,150 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "tab.downloads" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Downloads" } },
+        "zh" : { "stringUnit" : { "state" : "translated", "value" : "下载列表" } }
+      }
+    },
+    "tab.history" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "History" } },
+        "zh" : { "stringUnit" : { "state" : "translated", "value" : "历史记录" } }
+      }
+    },
+    "download.add" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Add Download" } },
+        "zh" : { "stringUnit" : { "state" : "translated", "value" : "添加下载" } }
+      }
+    },
+    "download.empty" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "No downloads yet" } },
+        "zh" : { "stringUnit" : { "state" : "translated", "value" : "暂无下载任务" } }
+      }
+    },
+    "download.status.downloading" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Downloading" } },
+        "zh" : { "stringUnit" : { "state" : "translated", "value" : "下载中" } }
+      }
+    },
+    "download.status.paused" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Paused" } },
+        "zh" : { "stringUnit" : { "state" : "translated", "value" : "已暂停" } }
+      }
+    },
+    "download.status.completed" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Completed" } },
+        "zh" : { "stringUnit" : { "state" : "translated", "value" : "已完成" } }
+      }
+    },
+    "download.status.failed" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Error" } },
+        "zh" : { "stringUnit" : { "state" : "translated", "value" : "错误" } }
+      }
+    },
+    "download.status.canceled" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Canceled" } },
+        "zh" : { "stringUnit" : { "state" : "translated", "value" : "已取消" } }
+      }
+    },
+    "download.status.scheduled" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Scheduled" } },
+        "zh" : { "stringUnit" : { "state" : "translated", "value" : "定时" } }
+      }
+    },
+    "download.search.placeholder" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Search downloads..." } },
+        "zh" : { "stringUnit" : { "state" : "translated", "value" : "搜索下载..." } }
+      }
+    },
+    "dialog.add.title" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Add Download" } },
+        "zh" : { "stringUnit" : { "state" : "translated", "value" : "添加下载" } }
+      }
+    },
+    "dialog.add.url.label" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "URL" } },
+        "zh" : { "stringUnit" : { "state" : "translated", "value" : "URL" } }
+      }
+    },
+    "dialog.add.savePath.label" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Save Path" } },
+        "zh" : { "stringUnit" : { "state" : "translated", "value" : "保存路径" } }
+      }
+    },
+    "dialog.add.threads.label" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Threads" } },
+        "zh" : { "stringUnit" : { "state" : "translated", "value" : "线程数" } }
+      }
+    },
+    "dialog.add.start" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Start Download" } },
+        "zh" : { "stringUnit" : { "state" : "translated", "value" : "开始下载" } }
+      }
+    },
+    "dialog.settings.title" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Settings" } },
+        "zh" : { "stringUnit" : { "state" : "translated", "value" : "设置" } }
+      }
+    },
+    "history.empty" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "No history yet" } },
+        "zh" : { "stringUnit" : { "state" : "translated", "value" : "暂无历史记录" } }
+      }
+    },
+    "notification.complete.title" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Download Complete" } },
+        "zh" : { "stringUnit" : { "state" : "translated", "value" : "下载完成" } }
+      }
+    },
+    "notification.failed.title" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Download Failed" } },
+        "zh" : { "stringUnit" : { "state" : "translated", "value" : "下载失败" } }
+      }
+    },
+    "settings.savePath" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Default Save Path" } },
+        "zh" : { "stringUnit" : { "state" : "translated", "value" : "默认保存路径" } }
+      }
+    },
+    "settings.threads" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Default Threads" } },
+        "zh" : { "stringUnit" : { "state" : "translated", "value" : "默认线程数" } }
+      }
+    },
+    "settings.language" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Language" } },
+        "zh" : { "stringUnit" : { "state" : "translated", "value" : "语言" } }
+      }
+    },
+    "settings.notifications" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Notify on completion" } },
+        "zh" : { "stringUnit" : { "state" : "translated", "value" : "下载完成时通知" } }
+      }
+    }
+  },
+  "version" : "1.0"
+}
