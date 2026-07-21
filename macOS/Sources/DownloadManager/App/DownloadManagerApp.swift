@@ -11,6 +11,9 @@ struct DownloadManagerApp: App {
     let settingsViewModel: SettingsViewModel
 
     init() {
+        // Initialize tray ASAP (before any delegate callbacks)
+        TrayService.shared.setup()
+
         let appSupport = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask).first!
             .appendingPathComponent("com.dm.app")
         let persistence = PersistenceService(dataDirectory: appSupport)

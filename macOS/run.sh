@@ -51,6 +51,11 @@ else
 EOF
 fi
 
+# Copy resources
+if [ -f "Sources/$APP_NAME/Resources/logo.png" ]; then
+    cp "Sources/$APP_NAME/Resources/logo.png" "$APP_BUNDLE/Contents/Resources/logo.png"
+fi
+
 echo "==> Ad-hoc signing (local dev)..."
 codesign --force --deep --sign - "$APP_BUNDLE" 2>/dev/null || true
 
